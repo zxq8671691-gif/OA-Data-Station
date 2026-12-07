@@ -3,8 +3,8 @@
     "name": "OA 数据总览",
     "subtitle": "OA 数据实时更新 · 公共档案",
     "edition": "2026-12-07",
-    "updated_at": "2026-12-06T21:49:23.485Z",
-    "verified_at": "2026-12-06T21:49:23.485Z",
+    "updated_at": "2026-12-07T03:25:30.172Z",
+    "verified_at": "2026-12-07T03:25:30.172Z",
     "timezone": "Asia/Shanghai",
     "notice": "每日一轮公开数据核验；X暂停。播放、帖文浏览及互动分开；K/M/万保留约数，未显示指标为空。快照不代表全网总量。",
     "source_audit_at": "2026-10-21",
@@ -66,7 +66,7 @@
     {
       "id": "oa_views",
       "label": "OA直拍累计观看",
-      "value": 2135012,
+      "value": 2135711,
       "unit": "次",
       "scope": "OA个人",
       "description": "仅已核验OA个人直拍；首次快照没有24小时增量",
@@ -75,7 +75,7 @@
     {
       "id": "oa_likes",
       "label": "OA直拍累计点赞",
-      "value": 34406,
+      "value": 34411,
       "unit": "次",
       "scope": "OA个人",
       "description": "仅官方 OA 单人直拍合计；已由 YouTube 官方API核验",
@@ -97,8 +97,8 @@
       "icon": "▶",
       "scope": "已收录OA个人视频累计观看（不代表全网）",
       "metric": "views",
-      "value": 2658280,
-      "last_updated": "2026-12-06T21:49:23.485Z",
+      "value": 2659154,
+      "last_updated": "2026-12-07T03:25:30.172Z",
       "status": "已核验 5/5 条",
       "source": "https://youtu.be/p1JBFI77kWo"
     },
@@ -198,11 +198,11 @@
       "url": "https://www.youtube.com/watch?v=pbmb_TsEugU",
       "thumbnail": "/assets/yt_pbmb_TsEugU.jpg",
       "thumbnail_source": "YouTube视频封面",
-      "views": 234262,
-      "likes": 5157,
+      "views": 234389,
+      "likes": 5156,
       "comments": 526,
-      "views_24h": 793,
-      "updated_at": "2026-12-06T21:49:23.485Z",
+      "views_24h": 756,
+      "updated_at": "2026-12-07T03:25:30.172Z",
       "source_tier": "官方发布",
       "metric_source": "YouTube Data API v3 / videos.list",
       "event_id": "show-kpop",
@@ -220,11 +220,11 @@
       "url": "https://www.youtube.com/watch?v=eB6vt-ne3A4",
       "thumbnail": "/assets/yt_eB6vt-ne3A4.jpg",
       "thumbnail_source": "YouTube视频封面",
-      "views": 259118,
+      "views": 259203,
       "likes": 2943,
       "comments": 209,
-      "views_24h": 1067,
-      "updated_at": "2026-12-06T21:49:23.485Z",
+      "views_24h": 944,
+      "updated_at": "2026-12-07T03:25:30.172Z",
       "source_tier": "官方发布",
       "metric_source": "YouTube Data API v3 / videos.list",
       "event_id": "show-kpop",
@@ -242,11 +242,11 @@
       "url": "https://www.youtube.com/watch?v=-TGCURaf8f8",
       "thumbnail": "/assets/yt_-TGCURaf8f8.jpg",
       "thumbnail_source": "YouTube视频封面",
-      "views": 300956,
-      "likes": 9056,
+      "views": 301053,
+      "likes": 9059,
       "comments": 1442,
-      "views_24h": 650,
-      "updated_at": "2026-12-06T21:49:23.485Z",
+      "views_24h": 655,
+      "updated_at": "2026-12-07T03:25:30.172Z",
       "source_tier": "官方发布",
       "metric_source": "YouTube Data API v3 / videos.list",
       "event_id": "show-kpop",
@@ -263,13 +263,13 @@
       "verified": true,
       "thumbnail": "/assets/yt_p1JBFI77kWo.jpg",
       "url": "https://www.youtube.com/watch?v=p1JBFI77kWo",
-      "views": 1641632,
-      "likes": 26306,
+      "views": 1642119,
+      "likes": 26312,
       "comments": 2160,
-      "updated_at": "2026-12-06T21:49:23.485Z",
+      "updated_at": "2026-12-07T03:25:30.172Z",
       "source_tier": "官方发布",
       "metric_source": "YouTube Data API v3 / videos.list",
-      "views_24h": 3539,
+      "views_24h": 3353,
       "thumbnail_source": "YouTube视频封面",
       "event_id": "mcountdown",
       "content_scope": "solo_fancam"
@@ -285,13 +285,13 @@
       "verified": true,
       "thumbnail": "/assets/yt_iXQsuYOyvos.jpg",
       "url": "https://www.youtube.com/watch?v=iXQsuYOyvos",
-      "views": 222312,
-      "likes": 4591,
+      "views": 222390,
+      "likes": 4592,
       "comments": 213,
-      "updated_at": "2026-12-06T21:49:23.485Z",
+      "updated_at": "2026-12-07T03:25:30.172Z",
       "source_tier": "官方发布",
       "metric_source": "YouTube Data API v3 / videos.list",
-      "views_24h": 576,
+      "views_24h": 571,
       "thumbnail_source": "YouTube视频封面",
       "event_id": "debut",
       "content_scope": "solo_teaser"
@@ -308,11 +308,11 @@
       "url": "https://www.youtube.com/watch?v=zzFt3QY6kC4",
       "thumbnail": "/assets/yt_zzFt3QY6kC4.jpg",
       "thumbnail_source": "YouTube视频封面",
-      "views": 2796222,
-      "likes": 33301,
+      "views": 2796552,
+      "likes": 33300,
       "comments": 2322,
-      "views_24h": 2515,
-      "updated_at": "2026-12-06T21:49:23.485Z",
+      "views_24h": 2393,
+      "updated_at": "2026-12-07T03:25:30.172Z",
       "source_tier": "官方发布",
       "metric_source": "YouTube Data API v3 / videos.list",
       "event_id": "the-show",
@@ -330,11 +330,11 @@
       "url": "https://www.youtube.com/watch?v=BkaGqUxvN6w",
       "thumbnail": "/assets/yt_BkaGqUxvN6w.jpg",
       "thumbnail_source": "YouTube视频封面",
-      "views": 380781,
+      "views": 380816,
       "likes": 4786,
       "comments": 292,
       "views_24h": 255,
-      "updated_at": "2026-12-06T21:49:23.485Z",
+      "updated_at": "2026-12-07T03:25:30.172Z",
       "source_tier": "官方发布",
       "metric_source": "YouTube Data API v3 / videos.list",
       "event_id": "the-show",
@@ -352,11 +352,11 @@
       "url": "https://www.youtube.com/watch?v=c7REvlMKFro",
       "thumbnail": "/assets/yt_c7REvlMKFro.jpg",
       "thumbnail_source": "YouTube视频封面",
-      "views": 3661121,
-      "likes": 75007,
+      "views": 3661939,
+      "likes": 75023,
       "comments": 8475,
-      "views_24h": 8213,
-      "updated_at": "2026-12-06T21:49:23.485Z",
+      "views_24h": 7448,
+      "updated_at": "2026-12-07T03:25:30.172Z",
       "source_tier": "官方发布",
       "metric_source": "YouTube Data API v3 / videos.list",
       "event_id": "the-show",
@@ -374,11 +374,11 @@
       "url": "https://www.youtube.com/watch?v=d2TTCQsHZfY",
       "thumbnail": "/assets/yt_d2TTCQsHZfY.jpg",
       "thumbnail_source": "YouTube视频封面",
-      "views": 686358,
-      "likes": 15088,
+      "views": 686575,
+      "likes": 15091,
       "comments": 1015,
-      "views_24h": 1868,
-      "updated_at": "2026-12-06T21:49:23.485Z",
+      "views_24h": 1750,
+      "updated_at": "2026-12-07T03:25:30.172Z",
       "source_tier": "官方发布",
       "metric_source": "YouTube Data API v3 / videos.list",
       "event_id": "the-show",
@@ -396,11 +396,11 @@
       "url": "https://www.youtube.com/watch?v=n9HYtcN6W4w",
       "thumbnail": "/assets/yt_n9HYtcN6W4w.jpg",
       "thumbnail_source": "YouTube视频封面",
-      "views": 7515215,
-      "likes": 62904,
-      "comments": 5240,
-      "views_24h": 32033,
-      "updated_at": "2026-12-06T21:49:23.485Z",
+      "views": 7518935,
+      "likes": 62932,
+      "comments": 5250,
+      "views_24h": 30548,
+      "updated_at": "2026-12-07T03:25:30.172Z",
       "source_tier": "官方发布",
       "metric_source": "YouTube Data API v3 / videos.list",
       "event_id": "mcountdown",
@@ -417,13 +417,13 @@
       "verified": true,
       "thumbnail": "/assets/yt_29Bn6d82Qgc.jpg",
       "url": "https://www.youtube.com/watch?v=29Bn6d82Qgc",
-      "views": 213574,
+      "views": 213601,
       "likes": 4018,
       "comments": 495,
-      "updated_at": "2026-12-06T21:49:23.485Z",
+      "updated_at": "2026-12-07T03:25:30.172Z",
       "source_tier": "官方发布",
       "metric_source": "YouTube Data API v3 / videos.list",
-      "views_24h": 205,
+      "views_24h": 162,
       "thumbnail_source": "YouTube视频封面",
       "event_id": "radio",
       "content_scope": "group_stage"
@@ -440,11 +440,11 @@
       "url": "https://www.youtube.com/watch?v=4LSlCfqF7Sc",
       "thumbnail": "/assets/yt_4LSlCfqF7Sc.jpg",
       "thumbnail_source": "YouTube视频封面",
-      "views": 1132497,
-      "likes": 22743,
+      "views": 1132926,
+      "likes": 22755,
       "comments": 814,
-      "views_24h": 3193,
-      "updated_at": "2026-12-06T21:49:23.485Z",
+      "views_24h": 2913,
+      "updated_at": "2026-12-07T03:25:30.172Z",
       "source_tier": "官方发布",
       "metric_source": "YouTube Data API v3 / videos.list",
       "event_id": "showcase",
@@ -759,27 +759,6 @@
   "history": {
     "videos": {
       "pbmb_TsEugU": [
-        {
-          "at": "2026-11-07T22:42:59.435Z",
-          "date": "2026-11-08",
-          "views": 203606,
-          "likes": 4786,
-          "comments": 526
-        },
-        {
-          "at": "2026-11-08T01:08:45.020Z",
-          "date": "2026-11-08",
-          "views": 203606,
-          "likes": 4786,
-          "comments": 526
-        },
-        {
-          "at": "2026-11-08T02:56:14.062Z",
-          "date": "2026-11-08",
-          "views": 203779,
-          "likes": 4789,
-          "comments": 526
-        },
         {
           "at": "2026-11-08T04:57:22.718Z",
           "date": "2026-11-08",
@@ -2067,30 +2046,16 @@
           "views": 234262,
           "likes": 5157,
           "comments": 526
+        },
+        {
+          "at": "2026-12-07T03:25:30.172Z",
+          "date": "2026-12-07",
+          "views": 234389,
+          "likes": 5156,
+          "comments": 526
         }
       ],
       "eB6vt-ne3A4": [
-        {
-          "at": "2026-11-07T22:42:59.435Z",
-          "date": "2026-11-08",
-          "views": 159007,
-          "likes": 2209,
-          "comments": 183
-        },
-        {
-          "at": "2026-11-08T01:08:45.020Z",
-          "date": "2026-11-08",
-          "views": 159182,
-          "likes": 2214,
-          "comments": 183
-        },
-        {
-          "at": "2026-11-08T02:56:14.062Z",
-          "date": "2026-11-08",
-          "views": 159388,
-          "likes": 2216,
-          "comments": 184
-        },
         {
           "at": "2026-11-08T04:57:22.718Z",
           "date": "2026-11-08",
@@ -3378,30 +3343,16 @@
           "views": 259118,
           "likes": 2943,
           "comments": 209
+        },
+        {
+          "at": "2026-12-07T03:25:30.172Z",
+          "date": "2026-12-07",
+          "views": 259203,
+          "likes": 2943,
+          "comments": 209
         }
       ],
       "-TGCURaf8f8": [
-        {
-          "at": "2026-11-07T22:42:59.435Z",
-          "date": "2026-11-08",
-          "views": 276235,
-          "likes": 8718,
-          "comments": 1438
-        },
-        {
-          "at": "2026-11-08T01:08:45.020Z",
-          "date": "2026-11-08",
-          "views": 276316,
-          "likes": 8718,
-          "comments": 1438
-        },
-        {
-          "at": "2026-11-08T02:56:14.062Z",
-          "date": "2026-11-08",
-          "views": 276413,
-          "likes": 8720,
-          "comments": 1438
-        },
         {
           "at": "2026-11-08T04:57:22.718Z",
           "date": "2026-11-08",
@@ -4689,30 +4640,16 @@
           "views": 300956,
           "likes": 9056,
           "comments": 1442
+        },
+        {
+          "at": "2026-12-07T03:25:30.172Z",
+          "date": "2026-12-07",
+          "views": 301053,
+          "likes": 9059,
+          "comments": 1442
         }
       ],
       "p1JBFI77kWo": [
-        {
-          "at": "2026-11-07T22:42:59.435Z",
-          "date": "2026-11-08",
-          "views": 1504431,
-          "likes": 24833,
-          "comments": 2124
-        },
-        {
-          "at": "2026-11-08T01:08:45.020Z",
-          "date": "2026-11-08",
-          "views": 1504852,
-          "likes": 24836,
-          "comments": 2124
-        },
-        {
-          "at": "2026-11-08T02:56:14.062Z",
-          "date": "2026-11-08",
-          "views": 1505256,
-          "likes": 24841,
-          "comments": 2124
-        },
         {
           "at": "2026-11-08T04:57:22.718Z",
           "date": "2026-11-08",
@@ -6000,30 +5937,16 @@
           "views": 1641632,
           "likes": 26306,
           "comments": 2160
+        },
+        {
+          "at": "2026-12-07T03:25:30.172Z",
+          "date": "2026-12-07",
+          "views": 1642119,
+          "likes": 26312,
+          "comments": 2160
         }
       ],
       "iXQsuYOyvos": [
-        {
-          "at": "2026-11-07T22:42:59.435Z",
-          "date": "2026-11-08",
-          "views": 204630,
-          "likes": 4196,
-          "comments": 209
-        },
-        {
-          "at": "2026-11-08T01:08:45.020Z",
-          "date": "2026-11-08",
-          "views": 204699,
-          "likes": 4199,
-          "comments": 209
-        },
-        {
-          "at": "2026-11-08T02:56:14.062Z",
-          "date": "2026-11-08",
-          "views": 204763,
-          "likes": 4201,
-          "comments": 209
-        },
         {
           "at": "2026-11-08T04:57:22.718Z",
           "date": "2026-11-08",
@@ -7311,30 +7234,16 @@
           "views": 222312,
           "likes": 4591,
           "comments": 213
+        },
+        {
+          "at": "2026-12-07T03:25:30.172Z",
+          "date": "2026-12-07",
+          "views": 222390,
+          "likes": 4592,
+          "comments": 213
         }
       ],
       "zzFt3QY6kC4": [
-        {
-          "at": "2026-11-07T22:42:59.435Z",
-          "date": "2026-11-08",
-          "views": 2643605,
-          "likes": 32362,
-          "comments": 2316
-        },
-        {
-          "at": "2026-11-08T01:08:45.020Z",
-          "date": "2026-11-08",
-          "views": 2643927,
-          "likes": 32369,
-          "comments": 2316
-        },
-        {
-          "at": "2026-11-08T02:56:14.062Z",
-          "date": "2026-11-08",
-          "views": 2644379,
-          "likes": 32371,
-          "comments": 2316
-        },
         {
           "at": "2026-11-08T04:57:22.718Z",
           "date": "2026-11-08",
@@ -8622,30 +8531,16 @@
           "views": 2796222,
           "likes": 33301,
           "comments": 2322
+        },
+        {
+          "at": "2026-12-07T03:25:30.172Z",
+          "date": "2026-12-07",
+          "views": 2796552,
+          "likes": 33300,
+          "comments": 2322
         }
       ],
       "BkaGqUxvN6w": [
-        {
-          "at": "2026-11-07T22:42:59.435Z",
-          "date": "2026-11-08",
-          "views": 367279,
-          "likes": 4695,
-          "comments": 297
-        },
-        {
-          "at": "2026-11-08T01:08:45.020Z",
-          "date": "2026-11-08",
-          "views": 367317,
-          "likes": 4695,
-          "comments": 297
-        },
-        {
-          "at": "2026-11-08T02:56:14.062Z",
-          "date": "2026-11-08",
-          "views": 367373,
-          "likes": 4694,
-          "comments": 297
-        },
         {
           "at": "2026-11-08T04:57:22.718Z",
           "date": "2026-11-08",
@@ -9933,30 +9828,16 @@
           "views": 380781,
           "likes": 4786,
           "comments": 292
+        },
+        {
+          "at": "2026-12-07T03:25:30.172Z",
+          "date": "2026-12-07",
+          "views": 380816,
+          "likes": 4786,
+          "comments": 292
         }
       ],
       "c7REvlMKFro": [
-        {
-          "at": "2026-11-07T22:42:59.435Z",
-          "date": "2026-11-08",
-          "views": 3320568,
-          "likes": 71007,
-          "comments": 8216
-        },
-        {
-          "at": "2026-11-08T01:08:45.020Z",
-          "date": "2026-11-08",
-          "views": 3321555,
-          "likes": 71023,
-          "comments": 8217
-        },
-        {
-          "at": "2026-11-08T02:56:14.062Z",
-          "date": "2026-11-08",
-          "views": 3322626,
-          "likes": 71042,
-          "comments": 8217
-        },
         {
           "at": "2026-11-08T04:57:22.718Z",
           "date": "2026-11-08",
@@ -11244,30 +11125,16 @@
           "views": 3661121,
           "likes": 75007,
           "comments": 8475
+        },
+        {
+          "at": "2026-12-07T03:25:30.172Z",
+          "date": "2026-12-07",
+          "views": 3661939,
+          "likes": 75023,
+          "comments": 8475
         }
       ],
       "d2TTCQsHZfY": [
-        {
-          "at": "2026-11-07T22:42:59.435Z",
-          "date": "2026-11-08",
-          "views": 593246,
-          "likes": 13877,
-          "comments": 999
-        },
-        {
-          "at": "2026-11-08T01:08:45.020Z",
-          "date": "2026-11-08",
-          "views": 593457,
-          "likes": 13881,
-          "comments": 999
-        },
-        {
-          "at": "2026-11-08T02:56:14.062Z",
-          "date": "2026-11-08",
-          "views": 593729,
-          "likes": 13883,
-          "comments": 999
-        },
         {
           "at": "2026-11-08T04:57:22.718Z",
           "date": "2026-11-08",
@@ -12555,30 +12422,16 @@
           "views": 686358,
           "likes": 15088,
           "comments": 1015
+        },
+        {
+          "at": "2026-12-07T03:25:30.172Z",
+          "date": "2026-12-07",
+          "views": 686575,
+          "likes": 15091,
+          "comments": 1015
         }
       ],
       "n9HYtcN6W4w": [
-        {
-          "at": "2026-11-07T22:42:59.435Z",
-          "date": "2026-11-08",
-          "views": 6373987,
-          "likes": 56689,
-          "comments": 5145
-        },
-        {
-          "at": "2026-11-08T01:08:45.020Z",
-          "date": "2026-11-08",
-          "views": 6376518,
-          "likes": 56712,
-          "comments": 5146
-        },
-        {
-          "at": "2026-11-08T02:56:14.062Z",
-          "date": "2026-11-08",
-          "views": 6379721,
-          "likes": 56734,
-          "comments": 5147
-        },
         {
           "at": "2026-11-08T04:57:22.718Z",
           "date": "2026-11-08",
@@ -13866,30 +13719,16 @@
           "views": 7515215,
           "likes": 62904,
           "comments": 5240
+        },
+        {
+          "at": "2026-12-07T03:25:30.172Z",
+          "date": "2026-12-07",
+          "views": 7518935,
+          "likes": 62932,
+          "comments": 5250
         }
       ],
       "29Bn6d82Qgc": [
-        {
-          "at": "2026-11-07T22:42:59.435Z",
-          "date": "2026-11-08",
-          "views": 202423,
-          "likes": 3920,
-          "comments": 491
-        },
-        {
-          "at": "2026-11-08T01:08:45.020Z",
-          "date": "2026-11-08",
-          "views": 202423,
-          "likes": 3920,
-          "comments": 491
-        },
-        {
-          "at": "2026-11-08T02:56:14.062Z",
-          "date": "2026-11-08",
-          "views": 202482,
-          "likes": 3922,
-          "comments": 491
-        },
         {
           "at": "2026-11-08T04:57:22.718Z",
           "date": "2026-11-08",
@@ -15177,30 +15016,16 @@
           "views": 213574,
           "likes": 4018,
           "comments": 495
+        },
+        {
+          "at": "2026-12-07T03:25:30.172Z",
+          "date": "2026-12-07",
+          "views": 213601,
+          "likes": 4018,
+          "comments": 495
         }
       ],
       "4LSlCfqF7Sc": [
-        {
-          "at": "2026-11-07T22:42:59.435Z",
-          "date": "2026-11-08",
-          "views": 1001998,
-          "likes": 19260,
-          "comments": 782
-        },
-        {
-          "at": "2026-11-08T01:08:45.020Z",
-          "date": "2026-11-08",
-          "views": 1002451,
-          "likes": 19277,
-          "comments": 782
-        },
-        {
-          "at": "2026-11-08T02:56:14.062Z",
-          "date": "2026-11-08",
-          "views": 1002896,
-          "likes": 19290,
-          "comments": 782
-        },
         {
           "at": "2026-11-08T04:57:22.718Z",
           "date": "2026-11-08",
@@ -16487,6 +16312,13 @@
           "date": "2026-12-07",
           "views": 1132497,
           "likes": 22743,
+          "comments": 814
+        },
+        {
+          "at": "2026-12-07T03:25:30.172Z",
+          "date": "2026-12-07",
+          "views": 1132926,
+          "likes": 22755,
           "comments": 814
         }
       ]
