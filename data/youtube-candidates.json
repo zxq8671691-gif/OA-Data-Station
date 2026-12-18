@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-17T06:49:49.371Z",
+  "collected_at": "2026-12-18T06:06:50.532Z",
   "notice": "Keyword-search candidates only, NOT verified OA personal videos or current hottest videos. Needs manual review.",
   "candidates": [
     {
@@ -8,9 +8,9 @@
       "channel": "A2O WORLD",
       "published_at": "2026-10-12T12:30:28Z",
       "url": "https://www.youtube.com/watch?v=D968qfUZMUE",
-      "views": 72157070,
-      "likes": 839798,
-      "comments": 35279,
+      "views": 72679418,
+      "likes": 842431,
+      "comments": 35333,
       "already_in_archive": false
     },
     {
@@ -19,9 +19,9 @@
       "channel": "Mnet K-POP",
       "published_at": "2026-10-15T09:43:28Z",
       "url": "https://www.youtube.com/watch?v=XAU5AtvpnRM",
-      "views": 26337695,
-      "likes": 232579,
-      "comments": 18903,
+      "views": 26492700,
+      "likes": 233202,
+      "comments": 18902,
       "already_in_archive": false
     },
     {
@@ -30,9 +30,9 @@
       "channel": "M2",
       "published_at": "2026-10-13T09:55:16Z",
       "url": "https://www.youtube.com/watch?v=93j1fDGi_-8",
-      "views": 24973683,
-      "likes": 216395,
-      "comments": 19352,
+      "views": 25107550,
+      "likes": 216867,
+      "comments": 19350,
       "already_in_archive": false
     },
     {
@@ -41,9 +41,9 @@
       "channel": "나보아",
       "published_at": "2026-11-01T09:48:34Z",
       "url": "https://www.youtube.com/watch?v=8sylgZxqdVc",
-      "views": 10234029,
-      "likes": 129363,
-      "comments": 3590,
+      "views": 10258051,
+      "likes": 129736,
+      "comments": 3598,
       "already_in_archive": false
     },
     {
@@ -52,9 +52,9 @@
       "channel": "KBS Kpop",
       "published_at": "2026-10-23T11:00:11Z",
       "url": "https://www.youtube.com/watch?v=k259hkI6eto",
-      "views": 9442646,
-      "likes": 47996,
-      "comments": 2607,
+      "views": 9513742,
+      "likes": 48208,
+      "comments": 2608,
       "already_in_archive": false
     },
     {
@@ -63,20 +63,9 @@
       "channel": "MBC WORLD",
       "published_at": "2026-10-26T09:00:39Z",
       "url": "https://www.youtube.com/watch?v=pKvx_bN74j4",
-      "views": 8354031,
-      "likes": 50067,
-      "comments": 2223,
-      "already_in_archive": false
-    },
-    {
-      "id": "qelRQwlthj4",
-      "title": "A2O LITE 최종 병기 같다는 아이찡",
-      "channel": "M2",
-      "published_at": "2026-10-15T09:24:52Z",
-      "url": "https://www.youtube.com/watch?v=qelRQwlthj4",
-      "views": 8217444,
-      "likes": 185739,
-      "comments": 4200,
+      "views": 8408682,
+      "likes": 50399,
+      "comments": 2227,
       "already_in_archive": false
     },
     {
@@ -85,9 +74,20 @@
       "channel": "관심인물",
       "published_at": "2026-10-25T04:00:35Z",
       "url": "https://www.youtube.com/watch?v=iJxXql1KJvM",
-      "views": 8183338,
-      "likes": 58509,
-      "comments": 6883,
+      "views": 8256087,
+      "likes": 59383,
+      "comments": 6924,
+      "already_in_archive": false
+    },
+    {
+      "id": "qelRQwlthj4",
+      "title": "A2O LITE 최종 병기 같다는 아이찡",
+      "channel": "M2",
+      "published_at": "2026-10-15T09:24:52Z",
+      "url": "https://www.youtube.com/watch?v=qelRQwlthj4",
+      "views": 8238271,
+      "likes": 186219,
+      "comments": 4203,
       "already_in_archive": false
     },
     {
@@ -96,9 +96,9 @@
       "channel": "kyl",
       "published_at": "2026-10-22T12:48:51Z",
       "url": "https://www.youtube.com/watch?v=25d5DpmXqhk",
-      "views": 8116877,
-      "likes": 143998,
-      "comments": 1597,
+      "views": 8142700,
+      "likes": 144578,
+      "comments": 1606,
       "already_in_archive": false
     },
     {
@@ -107,8 +107,8 @@
       "channel": "M2",
       "published_at": "2026-10-15T09:24:19Z",
       "url": "https://www.youtube.com/watch?v=n9HYtcN6W4w",
-      "views": 7816483,
-      "likes": 64365,
+      "views": 7846796,
+      "likes": 64515,
       "comments": 5249,
       "already_in_archive": true
     },
@@ -118,8 +118,8 @@
       "channel": "SBSKPOP X INKIGAYO",
       "published_at": "2026-10-26T08:00:36Z",
       "url": "https://www.youtube.com/watch?v=nfTtZW_oOh4",
-      "views": 7535871,
-      "likes": 42079,
+      "views": 7574990,
+      "likes": 42201,
       "comments": 1647,
       "already_in_archive": false
     },
@@ -129,9 +129,9 @@
       "channel": "ALL THE K-POP",
       "published_at": "2026-10-21T09:34:27Z",
       "url": "https://www.youtube.com/watch?v=UAo11PQf5DA",
-      "views": 7498954,
-      "likes": 56067,
-      "comments": 3324,
+      "views": 7533496,
+      "likes": 56159,
+      "comments": 3326,
       "already_in_archive": false
     },
     {
@@ -140,9 +140,9 @@
       "channel": "에이치아이피 HIP",
       "published_at": "2026-10-15T11:25:59Z",
       "url": "https://www.youtube.com/watch?v=Ck5YRksHvt0",
-      "views": 7442993,
-      "likes": 153392,
-      "comments": 1753,
+      "views": 7475653,
+      "likes": 154117,
+      "comments": 1756,
       "already_in_archive": false
     },
     {
@@ -151,9 +151,9 @@
       "channel": "M2",
       "published_at": "2026-10-16T08:01:36Z",
       "url": "https://www.youtube.com/watch?v=NcJK-PwxUO4",
-      "views": 7261291,
-      "likes": 97174,
-      "comments": 1077,
+      "views": 7280071,
+      "likes": 97358,
+      "comments": 1079,
       "already_in_archive": false
     },
     {
@@ -162,8 +162,8 @@
       "channel": "M2",
       "published_at": "2026-10-16T08:01:53Z",
       "url": "https://www.youtube.com/watch?v=ZNjYBuQoSRg",
-      "views": 7159092,
-      "likes": 142859,
+      "views": 7163268,
+      "likes": 142937,
       "comments": 2038,
       "already_in_archive": false
     },
@@ -173,9 +173,9 @@
       "channel": "M2",
       "published_at": "2026-10-16T08:00:30Z",
       "url": "https://www.youtube.com/watch?v=DcFl9z6qQAs",
-      "views": 6452531,
-      "likes": 96051,
-      "comments": 4571,
+      "views": 6470705,
+      "likes": 96273,
+      "comments": 4574,
       "already_in_archive": false
     },
     {
@@ -184,9 +184,9 @@
       "channel": "A2O WORLD",
       "published_at": "2026-11-13T09:00:36Z",
       "url": "https://www.youtube.com/watch?v=G_ej20-QWng",
-      "views": 5705588,
-      "likes": 110789,
-      "comments": 4182,
+      "views": 5747686,
+      "likes": 111117,
+      "comments": 4183,
       "already_in_archive": false
     },
     {
@@ -195,9 +195,9 @@
       "channel": "M2",
       "published_at": "2026-10-22T09:28:21Z",
       "url": "https://www.youtube.com/watch?v=KwOgOTrTtKI",
-      "views": 5049226,
-      "likes": 26623,
-      "comments": 1483,
+      "views": 5096278,
+      "likes": 26790,
+      "comments": 1486,
       "already_in_archive": false
     },
     {
@@ -206,9 +206,9 @@
       "channel": "M2",
       "published_at": "2026-10-16T08:01:26Z",
       "url": "https://www.youtube.com/watch?v=kOY8CgCyxBU",
-      "views": 4949075,
-      "likes": 108929,
-      "comments": 1276,
+      "views": 4960339,
+      "likes": 109294,
+      "comments": 1273,
       "already_in_archive": false
     },
     {
@@ -217,9 +217,9 @@
       "channel": "Mnet K-POP",
       "published_at": "2026-10-22T10:15:50Z",
       "url": "https://www.youtube.com/watch?v=IkPNSIWP1oc",
-      "views": 4875117,
-      "likes": 57572,
-      "comments": 3470,
+      "views": 4887252,
+      "likes": 57637,
+      "comments": 3473,
       "already_in_archive": false
     },
     {
@@ -228,9 +228,9 @@
       "channel": "Jaeguchi",
       "published_at": "2026-10-12T19:43:55Z",
       "url": "https://www.youtube.com/watch?v=tK6Ze7ngQQs",
-      "views": 4757806,
-      "likes": 22609,
-      "comments": 974,
+      "views": 4816774,
+      "likes": 22795,
+      "comments": 979,
       "already_in_archive": false
     },
     {
@@ -239,9 +239,9 @@
       "channel": "나보아",
       "published_at": "2026-10-24T01:00:38Z",
       "url": "https://www.youtube.com/watch?v=nJpZ8BAUw_Q",
-      "views": 4603406,
-      "likes": 37794,
-      "comments": 676,
+      "views": 4607568,
+      "likes": 37840,
+      "comments": 675,
       "already_in_archive": false
     },
     {
@@ -250,8 +250,8 @@
       "channel": "아이돌세상",
       "published_at": "2026-10-27T09:00:23Z",
       "url": "https://www.youtube.com/watch?v=rlPjZ2O2TQQ",
-      "views": 4557393,
-      "likes": 25655,
+      "views": 4576619,
+      "likes": 25783,
       "comments": 176,
       "already_in_archive": false
     },
@@ -261,9 +261,9 @@
       "channel": "Mhz 므흐즈: MBC RADIO",
       "published_at": "2026-10-21T05:16:25Z",
       "url": "https://www.youtube.com/watch?v=ZhJRckmkp2Y",
-      "views": 4534035,
-      "likes": 72961,
-      "comments": 3559,
+      "views": 4556849,
+      "likes": 73187,
+      "comments": 3561,
       "already_in_archive": false
     },
     {
@@ -272,31 +272,9 @@
       "channel": "A2O LITE Zip 에투라집",
       "published_at": "2026-12-01T14:54:39Z",
       "url": "https://www.youtube.com/watch?v=kBCYPq__P7k",
-      "views": 460267,
-      "likes": 3594,
-      "comments": 96,
-      "already_in_archive": false
-    },
-    {
-      "id": "oEl47fcCiUQ",
-      "title": "聴くたびに進化するA2O LITEの生歌",
-      "channel": "今日もK-POP",
-      "published_at": "2026-12-07T03:37:04Z",
-      "url": "https://www.youtube.com/watch?v=oEl47fcCiUQ",
-      "views": 434949,
-      "likes": 5188,
-      "comments": 41,
-      "already_in_archive": false
-    },
-    {
-      "id": "ilbm5k_pMZY",
-      "title": "👀 O pergunte ao seu amigo não-kpopper da vez é sobre Neon! 🤔 ‌\\#NEON #A2OLITE #A2O #kpopinpublic",
-      "channel": "BlackMoon Dance Team",
-      "published_at": "2026-12-09T21:51:36Z",
-      "url": "https://www.youtube.com/watch?v=ilbm5k_pMZY",
-      "views": 406540,
-      "likes": 6171,
-      "comments": 409,
+      "views": 462513,
+      "likes": 3618,
+      "comments": 99,
       "already_in_archive": false
     },
     {
@@ -305,9 +283,9 @@
       "channel": "麻辣音乐榜",
       "published_at": "2026-12-10T10:00:39Z",
       "url": "https://www.youtube.com/watch?v=7nOm0owExpI",
-      "views": 401780,
-      "likes": 7199,
-      "comments": 22,
+      "views": 406971,
+      "likes": 7304,
+      "comments": 24,
       "already_in_archive": false
     },
     {
@@ -316,8 +294,8 @@
       "channel": "에투라바라기",
       "published_at": "2026-12-09T08:00:16Z",
       "url": "https://www.youtube.com/watch?v=u2GDrkGM0Lg",
-      "views": 288283,
-      "likes": 2020,
+      "views": 289103,
+      "likes": 2025,
       "comments": 20,
       "already_in_archive": false
     },
@@ -327,9 +305,9 @@
       "channel": "Cyber Spill",
       "published_at": "2026-12-03T14:30:14Z",
       "url": "https://www.youtube.com/watch?v=a6VqqdBl8Fg",
-      "views": 263461,
-      "likes": 5597,
-      "comments": 536,
+      "views": 268299,
+      "likes": 5708,
+      "comments": 553,
       "already_in_archive": false
     },
     {
@@ -338,9 +316,9 @@
       "channel": "싱싱 - Sing Sing",
       "published_at": "2026-12-08T12:41:28Z",
       "url": "https://www.youtube.com/watch?v=4dvGdqvHMAw",
-      "views": 200540,
-      "likes": 4397,
-      "comments": 83,
+      "views": 209226,
+      "likes": 4548,
+      "comments": 84,
       "already_in_archive": false
     },
     {
@@ -349,8 +327,8 @@
       "channel": "♡︎ 𝑺𝒖𝒓𝒂𝒊𝒚𝒂 ♡︎\n",
       "published_at": "2026-12-10T09:09:07Z",
       "url": "https://www.youtube.com/watch?v=JguexNz5Y-s",
-      "views": 160855,
-      "likes": 2499,
+      "views": 176549,
+      "likes": 2697,
       "comments": 24,
       "already_in_archive": false
     },
@@ -360,8 +338,8 @@
       "channel": "다잇엄",
       "published_at": "2026-12-02T03:00:01Z",
       "url": "https://www.youtube.com/watch?v=VyguyC3F9DI",
-      "views": 153557,
-      "likes": 1446,
+      "views": 153683,
+      "likes": 1447,
       "comments": 107,
       "already_in_archive": false
     },
@@ -371,9 +349,9 @@
       "channel": "A2O LITE Zip 에투라집",
       "published_at": "2026-12-03T14:58:31Z",
       "url": "https://www.youtube.com/watch?v=fFngLe6slGI",
-      "views": 141758,
-      "likes": 1172,
-      "comments": 27,
+      "views": 144084,
+      "likes": 1194,
+      "comments": 28,
       "already_in_archive": false
     },
     {
@@ -382,8 +360,8 @@
       "channel": "인플루 KPOP",
       "published_at": "2026-11-26T11:30:09Z",
       "url": "https://www.youtube.com/watch?v=g-kyJTRQmc8",
-      "views": 136507,
-      "likes": 805,
+      "views": 138655,
+      "likes": 809,
       "comments": 62,
       "already_in_archive": false
     },
@@ -393,9 +371,9 @@
       "channel": "DANIE ILAND 🩶",
       "published_at": "2026-12-10T08:42:45Z",
       "url": "https://www.youtube.com/watch?v=C9q_wwgbYs0",
-      "views": 133609,
-      "likes": 7715,
-      "comments": 88,
+      "views": 135796,
+      "likes": 7850,
+      "comments": 90,
       "already_in_archive": false
     },
     {
@@ -404,8 +382,8 @@
       "channel": "A2O LITE Zip 에투라집",
       "published_at": "2026-12-04T14:07:38Z",
       "url": "https://www.youtube.com/watch?v=fEHRaZW27wg",
-      "views": 123272,
-      "likes": 1354,
+      "views": 124133,
+      "likes": 1365,
       "comments": 38,
       "already_in_archive": false
     },
@@ -415,31 +393,20 @@
       "channel": "Paradox Official",
       "published_at": "2026-12-09T11:00:10Z",
       "url": "https://www.youtube.com/watch?v=lYZIYJsLl_4",
-      "views": 102125,
-      "likes": 2919,
+      "views": 105768,
+      "likes": 2972,
       "comments": 51,
       "already_in_archive": false
     },
     {
-      "id": "-kMspeHtE3E",
-      "title": "에이투오 라이트 앵콜마다 멤버들이 뺏는 &#39;이 파트&#39; #아이돌라이브 #A2OLITE",
-      "channel": "국산의 반격",
-      "published_at": "2026-12-11T12:15:29Z",
-      "url": "https://www.youtube.com/watch?v=-kMspeHtE3E",
-      "views": 90320,
-      "likes": 552,
-      "comments": 9,
-      "already_in_archive": false
-    },
-    {
-      "id": "Jw05cp7dsLU",
-      "title": "[KPOP IN PUBLIC SPAIN ONE TAKE] A2O LITE ‘NEON’ // Dance Cover by W.O.W",
-      "channel": "W.O.W",
-      "published_at": "2026-12-07T14:00:10Z",
-      "url": "https://www.youtube.com/watch?v=Jw05cp7dsLU",
-      "views": 89784,
-      "likes": 3089,
-      "comments": 55,
+      "id": "gDZ_pZQ9mng",
+      "title": "5 AIJING Encore Moments That Stole Our Hearts | A2O LITE",
+      "channel": "KPOP Gem",
+      "published_at": "2026-12-16T04:42:50Z",
+      "url": "https://www.youtube.com/watch?v=gDZ_pZQ9mng",
+      "views": 103536,
+      "likes": 1549,
+      "comments": 25,
       "already_in_archive": false
     },
     {
@@ -448,9 +415,20 @@
       "channel": "A2O LITE Zip 에투라집",
       "published_at": "2026-12-02T14:28:39Z",
       "url": "https://www.youtube.com/watch?v=ekLHugqtfdE",
-      "views": 85117,
-      "likes": 891,
+      "views": 85639,
+      "likes": 899,
       "comments": 25,
+      "already_in_archive": false
+    },
+    {
+      "id": "31uTC6xaiTQ",
+      "title": "오아는 몇 초 동안 가만히 서 있었을까? #shorts #A2OLITE #에이투오라이트 #오아 #NEON #직캠 #관심인물",
+      "channel": "관심인물",
+      "published_at": "2026-12-17T08:15:19Z",
+      "url": "https://www.youtube.com/watch?v=31uTC6xaiTQ",
+      "views": 82554,
+      "likes": 678,
+      "comments": 27,
       "already_in_archive": false
     },
     {
@@ -459,20 +437,9 @@
       "channel": "남자의 시선",
       "published_at": "2026-12-11T06:00:21Z",
       "url": "https://www.youtube.com/watch?v=U9qmypyiLs8",
-      "views": 74708,
-      "likes": 848,
+      "views": 76007,
+      "likes": 870,
       "comments": 12,
-      "already_in_archive": false
-    },
-    {
-      "id": "xJYTaqQNcKI",
-      "title": "Things I have in common with A2O Lite members! #a2olite #kpop #shorts #fyp #kpopshorts",
-      "channel": "liteyaki1",
-      "published_at": "2026-12-07T10:00:09Z",
-      "url": "https://www.youtube.com/watch?v=xJYTaqQNcKI",
-      "views": 69648,
-      "likes": null,
-      "comments": 153,
       "already_in_archive": false
     },
     {
@@ -481,31 +448,20 @@
       "channel": "K-アイドル",
       "published_at": "2026-12-10T10:30:33Z",
       "url": "https://www.youtube.com/watch?v=bCTpPv4k3-c",
-      "views": 65078,
-      "likes": 555,
+      "views": 66637,
+      "likes": 561,
       "comments": 2,
       "already_in_archive": false
     },
     {
-      "id": "PEKY7iOLBv0",
-      "title": "This YOUNG Part Never Gets Old | A2O LITE",
-      "channel": "KPOP Gem",
-      "published_at": "2026-12-08T08:19:35Z",
-      "url": "https://www.youtube.com/watch?v=PEKY7iOLBv0",
-      "views": 57869,
-      "likes": 1396,
-      "comments": 13,
-      "already_in_archive": false
-    },
-    {
-      "id": "ytI0BLwZktA",
-      "title": "a2o lite 에투라 인기투표! #a2olite #a2o #에투라 #에이투오라이트",
-      "channel": "쇼카",
-      "published_at": "2026-12-10T09:30:01Z",
-      "url": "https://www.youtube.com/watch?v=ytI0BLwZktA",
-      "views": 50409,
-      "likes": 439,
-      "comments": 58,
+      "id": "4lvuB-WuNRU",
+      "title": "A2O Lite Xili Goes VIRAL For Her Robotic Dance Moves #kpop #viral #a2olite #korea",
+      "channel": "KPOP COOKIE 🍪",
+      "published_at": "2026-12-11T06:48:49Z",
+      "url": "https://www.youtube.com/watch?v=4lvuB-WuNRU",
+      "views": 50123,
+      "likes": 1074,
+      "comments": 21,
       "already_in_archive": false
     },
     {
@@ -514,9 +470,9 @@
       "channel": "El mundo ilustrado",
       "published_at": "2026-12-09T20:00:09Z",
       "url": "https://www.youtube.com/watch?v=McxfbL3LUs8",
-      "views": 37918,
-      "likes": 469,
-      "comments": 25,
+      "views": 40404,
+      "likes": 492,
+      "comments": 26,
       "already_in_archive": false
     },
     {
@@ -525,9 +481,20 @@
       "channel": "KPOP COOKIE 🍪",
       "published_at": "2026-12-12T16:16:21Z",
       "url": "https://www.youtube.com/watch?v=D1llO6FMT9Y",
-      "views": 34298,
-      "likes": 702,
-      "comments": 107,
+      "views": 39514,
+      "likes": 782,
+      "comments": 129,
+      "already_in_archive": false
+    },
+    {
+      "id": "jrwRAOCGydc",
+      "title": "A2O LITE 공주님들의 포근한 연말 홀리데이룩 🎄 [MTN 직캠]",
+      "channel": "MTN STAR",
+      "published_at": "2026-12-01T09:24:33Z",
+      "url": "https://www.youtube.com/watch?v=jrwRAOCGydc",
+      "views": 36946,
+      "likes": 638,
+      "comments": 76,
       "already_in_archive": false
     },
     {
@@ -536,7 +503,7 @@
       "channel": "국산의 반격",
       "published_at": "2026-12-08T03:15:20Z",
       "url": "https://www.youtube.com/watch?v=Wh38NhpVDGQ",
-      "views": 33458,
+      "views": 33459,
       "likes": 433,
       "comments": 5,
       "already_in_archive": false
@@ -547,31 +514,20 @@
       "channel": "A2O LITE Zip 에투라집",
       "published_at": "2026-12-11T12:09:53Z",
       "url": "https://www.youtube.com/watch?v=Fa40TAzqm74",
-      "views": 29081,
-      "likes": 528,
+      "views": 29430,
+      "likes": 533,
       "comments": 19,
       "already_in_archive": false
     },
     {
-      "id": "xETkpxF1Mpg",
-      "title": "[KPOP IN PUBLIC] A2O LITE (에이투오 라이트) - &#39;NEON&#39;",
-      "channel": "HKSA Dance Team",
-      "published_at": "2026-12-09T09:06:26Z",
-      "url": "https://www.youtube.com/watch?v=xETkpxF1Mpg",
-      "views": 22068,
-      "likes": 509,
-      "comments": 9,
-      "already_in_archive": false
-    },
-    {
-      "id": "btoKdecc2mQ",
-      "title": "[KPOP IN PUBLIC] A2O LITE (에이투오라이트) &#39;NEON&#39; Dance Cover by &#39;NO STAGE&#39; from Taiwan",
-      "channel": "NO STAGE",
-      "published_at": "2026-12-09T11:30:08Z",
-      "url": "https://www.youtube.com/watch?v=btoKdecc2mQ",
-      "views": 20163,
-      "likes": 412,
-      "comments": 23,
+      "id": "j4Sfy9TbIFY",
+      "title": "LA NUEVA CANCIÓN DE A2O LITE RECIBE CRITICAS Y BURLAS + CANCION INFANTIL; TODO HECHO CON IA + FLOP?",
+      "channel": "Sonnie",
+      "published_at": "2026-12-17T16:47:18Z",
+      "url": "https://www.youtube.com/watch?v=j4Sfy9TbIFY",
+      "views": 26099,
+      "likes": 520,
+      "comments": 147,
       "already_in_archive": false
     },
     {
@@ -580,8 +536,8 @@
       "channel": "KPOP COOKIE 🍪",
       "published_at": "2026-12-10T20:04:29Z",
       "url": "https://www.youtube.com/watch?v=82luHQ4Og6Y",
-      "views": 18078,
-      "likes": 564,
+      "views": 19709,
+      "likes": 611,
       "comments": 14,
       "already_in_archive": false
     },
@@ -591,20 +547,9 @@
       "channel": "iMBC연예",
       "published_at": "2026-12-04T03:50:14Z",
       "url": "https://www.youtube.com/watch?v=-32MfAee7cs",
-      "views": 16354,
+      "views": 16512,
       "likes": 453,
       "comments": 32,
-      "already_in_archive": false
-    },
-    {
-      "id": "EbQBwQ_39pE",
-      "title": "A2O LITE 멤버별 직캠 같은 초 틀면 일어나는 4단계 등판 #a2olite",
-      "channel": "에투라바라기",
-      "published_at": "2026-12-13T13:00:33Z",
-      "url": "https://www.youtube.com/watch?v=EbQBwQ_39pE",
-      "views": 15572,
-      "likes": 82,
-      "comments": 4,
       "already_in_archive": false
     },
     {
@@ -613,9 +558,20 @@
       "channel": "에투라바라기",
       "published_at": "2026-12-16T07:00:38Z",
       "url": "https://www.youtube.com/watch?v=Qo0B99hQY0w",
-      "views": 12973,
-      "likes": 157,
+      "views": 16452,
+      "likes": 174,
       "comments": 0,
+      "already_in_archive": false
+    },
+    {
+      "id": "xBii2OFsUc4",
+      "title": "AIJING Has the Cutest Reactions Ever | A2O LITE",
+      "channel": "KPOP Gem",
+      "published_at": "2026-12-12T06:43:04Z",
+      "url": "https://www.youtube.com/watch?v=xBii2OFsUc4",
+      "views": 14996,
+      "likes": 450,
+      "comments": 3,
       "already_in_archive": false
     },
     {
@@ -624,9 +580,9 @@
       "channel": "KPOP COOKIE 🍪",
       "published_at": "2026-12-12T11:23:52Z",
       "url": "https://www.youtube.com/watch?v=AryJ-lrAdhM",
-      "views": 12872,
-      "likes": 303,
-      "comments": 5,
+      "views": 14126,
+      "likes": 321,
+      "comments": 7,
       "already_in_archive": false
     },
     {
@@ -635,9 +591,20 @@
       "channel": "Sonnie",
       "published_at": "2026-12-12T15:32:02Z",
       "url": "https://www.youtube.com/watch?v=vXlHIYnaocc",
-      "views": 11916,
-      "likes": 285,
+      "views": 11979,
+      "likes": 284,
       "comments": 95,
+      "already_in_archive": false
+    },
+    {
+      "id": "iHvEmf7Qvcg",
+      "title": "A2O Lite Members&#39; Ages in 2027 #kpop #viral #a2olite #korea #newjeans #illit",
+      "channel": "KPOP COOKIE 🍪",
+      "published_at": "2026-12-13T15:30:21Z",
+      "url": "https://www.youtube.com/watch?v=iHvEmf7Qvcg",
+      "views": 10925,
+      "likes": 289,
+      "comments": 15,
       "already_in_archive": false
     },
     {
@@ -646,7 +613,7 @@
       "channel": "무대뭐볼래",
       "published_at": "2026-12-06T05:30:07Z",
       "url": "https://www.youtube.com/watch?v=hCfA6lP5tJ8",
-      "views": 10874,
+      "views": 10896,
       "likes": 65,
       "comments": 0,
       "already_in_archive": false
@@ -657,9 +624,20 @@
       "channel": "Hareen",
       "published_at": "2026-12-05T05:35:20Z",
       "url": "https://www.youtube.com/watch?v=S_bdxUoS4l0",
-      "views": 8030,
+      "views": 8032,
       "likes": 94,
       "comments": 3,
+      "already_in_archive": false
+    },
+    {
+      "id": "2QM07Qf0u2s",
+      "title": "A2O LITE ~ NEON 💚🧡",
+      "channel": "Ann Choi",
+      "published_at": "2026-12-11T20:31:27Z",
+      "url": "https://www.youtube.com/watch?v=2QM07Qf0u2s",
+      "views": 7848,
+      "likes": 107,
+      "comments": 1,
       "already_in_archive": false
     },
     {
@@ -668,7 +646,7 @@
       "channel": "KP WORLD CHANNEL",
       "published_at": "2026-12-10T13:02:32Z",
       "url": "https://www.youtube.com/watch?v=yZmtUlwjQiQ",
-      "views": 5777,
+      "views": 5874,
       "likes": 70,
       "comments": 16,
       "already_in_archive": false
@@ -679,8 +657,8 @@
       "channel": "ZCAM",
       "published_at": "2026-12-01T12:14:10Z",
       "url": "https://www.youtube.com/watch?v=EjXZv30fu2A",
-      "views": 5041,
-      "likes": 124,
+      "views": 5249,
+      "likes": 127,
       "comments": 5,
       "already_in_archive": false
     },
@@ -690,8 +668,8 @@
       "channel": "MTN STAR",
       "published_at": "2026-12-07T09:00:00Z",
       "url": "https://www.youtube.com/watch?v=R-jXQQ9U7RA",
-      "views": 4800,
-      "likes": 58,
+      "views": 4911,
+      "likes": 59,
       "comments": 2,
       "already_in_archive": false
     },
@@ -701,8 +679,8 @@
       "channel": "MTN STAR",
       "published_at": "2026-12-01T09:34:59Z",
       "url": "https://www.youtube.com/watch?v=19IFpR5_P5o",
-      "views": 2851,
-      "likes": 72,
+      "views": 2883,
+      "likes": 73,
       "comments": 8,
       "already_in_archive": false
     },
@@ -712,20 +690,20 @@
       "channel": "여돌사랑맥스",
       "published_at": "2026-12-01T13:00:37Z",
       "url": "https://www.youtube.com/watch?v=PcZC3OVFjuE",
-      "views": 2439,
+      "views": 2458,
       "likes": 26,
       "comments": 2,
       "already_in_archive": false
     },
     {
-      "id": "piztCMKoPHs",
-      "title": "A2O LITE「NEON」SHOW K-POPで1位！デビュー曲で通算12勝目＆トリプルクラウン #A2OLITE #NEON #SHOWKPOP #KPOP #BIGBANG #GiiiRIP",
-      "channel": "にんじんmusic",
-      "published_at": "2026-12-09T13:00:19Z",
-      "url": "https://www.youtube.com/watch?v=piztCMKoPHs",
-      "views": 1183,
-      "likes": 3,
-      "comments": 0,
+      "id": "Hg2Qgef46Yg",
+      "title": "[KPOP IN PUBLIC | ONE TAKE] A2O LITE (에이투오 라이트) - &#39;NEON&#39; COVERED BY VENUS | MADRID",
+      "channel": "Venus Official",
+      "published_at": "2026-12-17T15:00:06Z",
+      "url": "https://www.youtube.com/watch?v=Hg2Qgef46Yg",
+      "views": 862,
+      "likes": 67,
+      "comments": 21,
       "already_in_archive": false
     },
     {
@@ -734,8 +712,8 @@
       "channel": "dont moose with me",
       "published_at": "2026-12-14T09:00:26Z",
       "url": "https://www.youtube.com/watch?v=wAvkzRuSiic",
-      "views": 454,
-      "likes": 3,
+      "views": 570,
+      "likes": 4,
       "comments": 0,
       "already_in_archive": false
     },
@@ -745,7 +723,7 @@
       "channel": "셀패진",
       "published_at": "2026-12-10T06:10:30Z",
       "url": "https://www.youtube.com/watch?v=Wy2B-TQFjMw",
-      "views": 379,
+      "views": 388,
       "likes": 8,
       "comments": 0,
       "already_in_archive": false
@@ -756,19 +734,8 @@
       "channel": "K-스타 레터",
       "published_at": "2026-12-16T01:15:53Z",
       "url": "https://www.youtube.com/watch?v=QwxYtxHeQR8",
-      "views": 225,
-      "likes": 4,
-      "comments": 0,
-      "already_in_archive": false
-    },
-    {
-      "id": "Hg2Qgef46Yg",
-      "title": "[KPOP IN PUBLIC | ONE TAKE] A2O LITE (에이투오 라이트) - &#39;NEON&#39; COVERED BY VENUS | MADRID",
-      "channel": "Venus Official",
-      "published_at": "2026-12-16T15:31:22Z",
-      "url": "https://www.youtube.com/watch?v=Hg2Qgef46Yg",
-      "views": 0,
-      "likes": 5,
+      "views": 262,
+      "likes": 6,
       "comments": 0,
       "already_in_archive": false
     }
