@@ -3,8 +3,8 @@
     "name": "OA 数据总览",
     "subtitle": "OA 数据实时更新 · 公共档案",
     "edition": "2026-12-26",
-    "updated_at": "2026-12-25T23:56:56.597Z",
-    "verified_at": "2026-12-25T23:56:56.597Z",
+    "updated_at": "2026-12-26T05:46:51.656Z",
+    "verified_at": "2026-12-26T05:46:51.656Z",
     "timezone": "Asia/Shanghai",
     "notice": "每日一轮公开数据核验；X暂停。播放、帖文浏览及互动分开；K/M/万保留约数，未显示指标为空。快照不代表全网总量。",
     "source_audit_at": "2026-10-21",
@@ -66,7 +66,7 @@
     {
       "id": "oa_views",
       "label": "OA直拍累计观看",
-      "value": 2219726,
+      "value": 2220425,
       "unit": "次",
       "scope": "OA个人",
       "description": "仅已核验OA个人直拍；首次快照没有24小时增量",
@@ -75,7 +75,7 @@
     {
       "id": "oa_likes",
       "label": "OA直拍累计点赞",
-      "value": 35277,
+      "value": 35279,
       "unit": "次",
       "scope": "OA个人",
       "description": "仅官方 OA 单人直拍合计；已由 YouTube 官方API核验",
@@ -97,8 +97,8 @@
       "icon": "▶",
       "scope": "已收录OA个人视频累计观看（不代表全网）",
       "metric": "views",
-      "value": 2761755,
-      "last_updated": "2026-12-25T23:56:56.597Z",
+      "value": 2762568,
+      "last_updated": "2026-12-26T05:46:51.656Z",
       "status": "已核验 5/5 条",
       "source": "https://youtu.be/p1JBFI77kWo"
     },
@@ -198,11 +198,11 @@
       "url": "https://www.youtube.com/watch?v=pbmb_TsEugU",
       "thumbnail": "/assets/yt_pbmb_TsEugU.jpg",
       "thumbnail_source": "YouTube视频封面",
-      "views": 245336,
+      "views": 245413,
       "likes": 5283,
-      "comments": 527,
-      "views_24h": 490,
-      "updated_at": "2026-12-25T23:56:56.597Z",
+      "comments": 529,
+      "views_24h": 437,
+      "updated_at": "2026-12-26T05:46:51.656Z",
       "source_tier": "官方发布",
       "metric_source": "YouTube Data API v3 / videos.list",
       "event_id": "show-kpop",
@@ -220,11 +220,11 @@
       "url": "https://www.youtube.com/watch?v=eB6vt-ne3A4",
       "thumbnail": "/assets/yt_eB6vt-ne3A4.jpg",
       "thumbnail_source": "YouTube视频封面",
-      "views": 277122,
-      "likes": 3094,
+      "views": 277253,
+      "likes": 3095,
       "comments": 215,
-      "views_24h": 627,
-      "updated_at": "2026-12-25T23:56:56.597Z",
+      "views_24h": 585,
+      "updated_at": "2026-12-26T05:46:51.656Z",
       "source_tier": "官方发布",
       "metric_source": "YouTube Data API v3 / videos.list",
       "event_id": "show-kpop",
@@ -242,11 +242,11 @@
       "url": "https://www.youtube.com/watch?v=-TGCURaf8f8",
       "thumbnail": "/assets/yt_-TGCURaf8f8.jpg",
       "thumbnail_source": "YouTube视频封面",
-      "views": 310441,
-      "likes": 9176,
+      "views": 310511,
+      "likes": 9179,
       "comments": 1441,
-      "views_24h": 394,
-      "updated_at": "2026-12-25T23:56:56.597Z",
+      "views_24h": 390,
+      "updated_at": "2026-12-26T05:46:51.656Z",
       "source_tier": "官方发布",
       "metric_source": "YouTube Data API v3 / videos.list",
       "event_id": "show-kpop",
@@ -263,13 +263,13 @@
       "verified": true,
       "thumbnail": "/assets/yt_p1JBFI77kWo.jpg",
       "url": "https://www.youtube.com/watch?v=p1JBFI77kWo",
-      "views": 1697268,
-      "likes": 26900,
+      "views": 1697759,
+      "likes": 26901,
       "comments": 2173,
-      "updated_at": "2026-12-25T23:56:56.597Z",
+      "updated_at": "2026-12-26T05:46:51.656Z",
       "source_tier": "官方发布",
       "metric_source": "YouTube Data API v3 / videos.list",
-      "views_24h": 2388,
+      "views_24h": 2421,
       "thumbnail_source": "YouTube视频封面",
       "event_id": "mcountdown",
       "content_scope": "solo_fancam"
@@ -285,13 +285,13 @@
       "verified": true,
       "thumbnail": "/assets/yt_iXQsuYOyvos.jpg",
       "url": "https://www.youtube.com/watch?v=iXQsuYOyvos",
-      "views": 231588,
-      "likes": 4795,
+      "views": 231632,
+      "likes": 4797,
       "comments": 213,
-      "updated_at": "2026-12-25T23:56:56.597Z",
+      "updated_at": "2026-12-26T05:46:51.656Z",
       "source_tier": "官方发布",
       "metric_source": "YouTube Data API v3 / videos.list",
-      "views_24h": 311,
+      "views_24h": 309,
       "thumbnail_source": "YouTube视频封面",
       "event_id": "debut",
       "content_scope": "solo_teaser"
@@ -308,11 +308,11 @@
       "url": "https://www.youtube.com/watch?v=zzFt3QY6kC4",
       "thumbnail": "/assets/yt_zzFt3QY6kC4.jpg",
       "thumbnail_source": "YouTube视频封面",
-      "views": 2841403,
-      "likes": 33509,
-      "comments": 2315,
-      "views_24h": 1647,
-      "updated_at": "2026-12-25T23:56:56.597Z",
+      "views": 2841768,
+      "likes": 33511,
+      "comments": 2314,
+      "views_24h": 1632,
+      "updated_at": "2026-12-26T05:46:51.656Z",
       "source_tier": "官方发布",
       "metric_source": "YouTube Data API v3 / videos.list",
       "event_id": "the-show",
@@ -330,11 +330,11 @@
       "url": "https://www.youtube.com/watch?v=BkaGqUxvN6w",
       "thumbnail": "/assets/yt_BkaGqUxvN6w.jpg",
       "thumbnail_source": "YouTube视频封面",
-      "views": 384257,
+      "views": 384275,
       "likes": 4815,
       "comments": 293,
-      "views_24h": 134,
-      "updated_at": "2026-12-25T23:56:56.597Z",
+      "views_24h": 135,
+      "updated_at": "2026-12-26T05:46:51.656Z",
       "source_tier": "官方发布",
       "metric_source": "YouTube Data API v3 / videos.list",
       "event_id": "the-show",
@@ -352,11 +352,11 @@
       "url": "https://www.youtube.com/watch?v=c7REvlMKFro",
       "thumbnail": "/assets/yt_c7REvlMKFro.jpg",
       "thumbnail_source": "YouTube视频封面",
-      "views": 3789238,
-      "likes": 76540,
-      "comments": 8459,
-      "views_24h": 5183,
-      "updated_at": "2026-12-25T23:56:56.597Z",
+      "views": 3790136,
+      "likes": 76559,
+      "comments": 8456,
+      "views_24h": 5088,
+      "updated_at": "2026-12-26T05:46:51.656Z",
       "source_tier": "官方发布",
       "metric_source": "YouTube Data API v3 / videos.list",
       "event_id": "the-show",
@@ -374,11 +374,11 @@
       "url": "https://www.youtube.com/watch?v=d2TTCQsHZfY",
       "thumbnail": "/assets/yt_d2TTCQsHZfY.jpg",
       "thumbnail_source": "YouTube视频封面",
-      "views": 746953,
-      "likes": 15727,
+      "views": 747339,
+      "likes": 15731,
       "comments": 1019,
-      "views_24h": 2133,
-      "updated_at": "2026-12-25T23:56:56.597Z",
+      "views_24h": 1998,
+      "updated_at": "2026-12-26T05:46:51.656Z",
       "source_tier": "官方发布",
       "metric_source": "YouTube Data API v3 / videos.list",
       "event_id": "the-show",
@@ -396,11 +396,11 @@
       "url": "https://www.youtube.com/watch?v=n9HYtcN6W4w",
       "thumbnail": "/assets/yt_n9HYtcN6W4w.jpg",
       "thumbnail_source": "YouTube视频封面",
-      "views": 8084864,
-      "likes": 65572,
-      "comments": 5256,
-      "views_24h": 37523,
-      "updated_at": "2026-12-25T23:56:56.597Z",
+      "views": 8092134,
+      "likes": 65600,
+      "comments": 5255,
+      "views_24h": 37068,
+      "updated_at": "2026-12-26T05:46:51.656Z",
       "source_tier": "官方发布",
       "metric_source": "YouTube Data API v3 / videos.list",
       "event_id": "mcountdown",
@@ -417,13 +417,13 @@
       "verified": true,
       "thumbnail": "/assets/yt_29Bn6d82Qgc.jpg",
       "url": "https://www.youtube.com/watch?v=29Bn6d82Qgc",
-      "views": 216186,
+      "views": 216194,
       "likes": 4041,
       "comments": 492,
-      "updated_at": "2026-12-25T23:56:56.597Z",
+      "updated_at": "2026-12-26T05:46:51.656Z",
       "source_tier": "官方发布",
       "metric_source": "YouTube Data API v3 / videos.list",
-      "views_24h": 101,
+      "views_24h": 95,
       "thumbnail_source": "YouTube视频封面",
       "event_id": "radio",
       "content_scope": "group_stage"
@@ -440,11 +440,11 @@
       "url": "https://www.youtube.com/watch?v=4LSlCfqF7Sc",
       "thumbnail": "/assets/yt_4LSlCfqF7Sc.jpg",
       "thumbnail_source": "YouTube视频封面",
-      "views": 1183654,
-      "likes": 23870,
+      "views": 1184034,
+      "likes": 23879,
       "comments": 825,
-      "views_24h": 1651,
-      "updated_at": "2026-12-25T23:56:56.597Z",
+      "views_24h": 1643,
+      "updated_at": "2026-12-26T05:46:51.656Z",
       "source_tier": "官方发布",
       "metric_source": "YouTube Data API v3 / videos.list",
       "event_id": "showcase",
@@ -1276,6 +1276,13 @@
           "views": 245336,
           "likes": 5283,
           "comments": 527
+        },
+        {
+          "at": "2026-12-26T05:46:51.656Z",
+          "date": "2026-12-26",
+          "views": 245413,
+          "likes": 5283,
+          "comments": 529
         }
       ],
       "eB6vt-ne3A4": [
@@ -1795,6 +1802,13 @@
           "date": "2026-12-26",
           "views": 277122,
           "likes": 3094,
+          "comments": 215
+        },
+        {
+          "at": "2026-12-26T05:46:51.656Z",
+          "date": "2026-12-26",
+          "views": 277253,
+          "likes": 3095,
           "comments": 215
         }
       ],
@@ -2316,6 +2330,13 @@
           "views": 310441,
           "likes": 9176,
           "comments": 1441
+        },
+        {
+          "at": "2026-12-26T05:46:51.656Z",
+          "date": "2026-12-26",
+          "views": 310511,
+          "likes": 9179,
+          "comments": 1441
         }
       ],
       "p1JBFI77kWo": [
@@ -2835,6 +2856,13 @@
           "date": "2026-12-26",
           "views": 1697268,
           "likes": 26900,
+          "comments": 2173
+        },
+        {
+          "at": "2026-12-26T05:46:51.656Z",
+          "date": "2026-12-26",
+          "views": 1697759,
+          "likes": 26901,
           "comments": 2173
         }
       ],
@@ -3356,6 +3384,13 @@
           "views": 231588,
           "likes": 4795,
           "comments": 213
+        },
+        {
+          "at": "2026-12-26T05:46:51.656Z",
+          "date": "2026-12-26",
+          "views": 231632,
+          "likes": 4797,
+          "comments": 213
         }
       ],
       "zzFt3QY6kC4": [
@@ -3876,6 +3911,13 @@
           "views": 2841403,
           "likes": 33509,
           "comments": 2315
+        },
+        {
+          "at": "2026-12-26T05:46:51.656Z",
+          "date": "2026-12-26",
+          "views": 2841768,
+          "likes": 33511,
+          "comments": 2314
         }
       ],
       "BkaGqUxvN6w": [
@@ -4394,6 +4436,13 @@
           "at": "2026-12-25T23:56:56.597Z",
           "date": "2026-12-26",
           "views": 384257,
+          "likes": 4815,
+          "comments": 293
+        },
+        {
+          "at": "2026-12-26T05:46:51.656Z",
+          "date": "2026-12-26",
+          "views": 384275,
           "likes": 4815,
           "comments": 293
         }
@@ -4916,6 +4965,13 @@
           "views": 3789238,
           "likes": 76540,
           "comments": 8459
+        },
+        {
+          "at": "2026-12-26T05:46:51.656Z",
+          "date": "2026-12-26",
+          "views": 3790136,
+          "likes": 76559,
+          "comments": 8456
         }
       ],
       "d2TTCQsHZfY": [
@@ -5435,6 +5491,13 @@
           "date": "2026-12-26",
           "views": 746953,
           "likes": 15727,
+          "comments": 1019
+        },
+        {
+          "at": "2026-12-26T05:46:51.656Z",
+          "date": "2026-12-26",
+          "views": 747339,
+          "likes": 15731,
           "comments": 1019
         }
       ],
@@ -5956,6 +6019,13 @@
           "views": 8084864,
           "likes": 65572,
           "comments": 5256
+        },
+        {
+          "at": "2026-12-26T05:46:51.656Z",
+          "date": "2026-12-26",
+          "views": 8092134,
+          "likes": 65600,
+          "comments": 5255
         }
       ],
       "29Bn6d82Qgc": [
@@ -6474,6 +6544,13 @@
           "at": "2026-12-25T23:56:56.597Z",
           "date": "2026-12-26",
           "views": 216186,
+          "likes": 4041,
+          "comments": 492
+        },
+        {
+          "at": "2026-12-26T05:46:51.656Z",
+          "date": "2026-12-26",
+          "views": 216194,
           "likes": 4041,
           "comments": 492
         }
@@ -6995,6 +7072,13 @@
           "date": "2026-12-26",
           "views": 1183654,
           "likes": 23870,
+          "comments": 825
+        },
+        {
+          "at": "2026-12-26T05:46:51.656Z",
+          "date": "2026-12-26",
+          "views": 1184034,
+          "likes": 23879,
           "comments": 825
         }
       ]
